@@ -6,7 +6,7 @@
 Создан симметричный ключ в KMS и зашифрован бакет Object Storage.
 
 ### Манифест
-- [kms.tf](https://github.com/ryltsevavikyla-coder/your-repo/blob/main/kms.tf)
+- [kms.tf](https://github.com/ryltsevavikyla-coder/15.3/blob/main/kms.tf)
 
 ### Скриншоты
 
